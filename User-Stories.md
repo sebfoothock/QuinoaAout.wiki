@@ -7,7 +7,7 @@
 
 ### Tâches
 * Ajout d'une page administrateur qui permet à celui-ci de modifier, supprimer, ajouter, vérifier une fiche d'un personnage
-* Accessible depuis la navbar sur le compte administrateur. Lorsque l'on clique dessus une page apparait avec au dessus les différentes options avec les champs à compléter pour appliquer ce que l'administrateur désire faire.<br /><br />
+* Accessible depuis la navbar sur le compte administrateur. Lorsque l'on clique dessus une page apparait avec au dessus les différentes options avec les champs à compléter pour appliquer ce que l'administrateur désire faire.<br />
 
 Les champs à compléter : 
 * Le nom
