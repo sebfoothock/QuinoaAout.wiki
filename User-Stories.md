@@ -3,7 +3,6 @@
 ### Prérequis 
 * Avoir un compte d'administrateur.
 * Pouvoir se connecter à la plateforme.
-* La page administrateur se trouve sur le lien ...
 
 ### Tâches
 * Ajout d'une page administrateur qui permet à celui-ci de modifier, supprimer, ajouter, vérifier une fiche d'un personnage
@@ -29,4 +28,20 @@ Lorsqu'une fiche est modifier, ajouter ou supprimer, les modifications se font d
 
 ### screens
 
+## Création d'une page "Histoire de lutte" a fin que l'utilisateur puissent se renseigner sur les grandes désobéissance dans le monde sans obligatoirement faire le site (3)
 
+### Prérequis 
+* Avoir un compte
+* Pouvoir se connecter à la plateforme.
+
+### Tâches
+* Ajout d'une page "Histoire de lutte qui permet à l'utilisateur de se renseigner sur une fiche d'un personnage
+* Accessible depuis la navbar. Lorsque l'on clique dessus une page apparait avec les différentes fiches. Il ne reste plus qu'à cliquer sur la fiche pour qu'un popup s'affiche avec toutes les informations nécéssaire à celui-ci.<br />
+
+### Critères de réussite
+* Toutes les désobéissance s'y trouve trié par ordre croissant sur la date
+* L'image est cliquable pour en savoir plus sur le personnage
+* Design simple et validé par l'asbl
+* accessible depuis la navbar
+
+### screens
