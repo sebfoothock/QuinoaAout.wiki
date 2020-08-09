@@ -10,7 +10,7 @@ L'outil laisse aussi la place aux échanges et à l'action avec des mises en sit
 * **Sebastien Raemdonck :** PHP, Symfony, JS+JQuery, node.JS, Vue, React
 
 ## Technologies utilisées
-* **Fronted :** Pour le fronted de notre projet nous avons décidé d'utiliser du **JavaScript**.
+* **Fronted :** Pour le fronted de notre projet nous avons décidé d'utiliser du **JavaScript** et du **boostrap**.
 * **Backend :** Pour le backend de notre projet nous avons décidé d'utiliser du **Java**.
 * **SGBD :** Pour la base de données de notre projet nous avons décidé d'utiliser du **MongoDB**.
 
