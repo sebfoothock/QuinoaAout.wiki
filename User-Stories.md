@@ -11,8 +11,22 @@
 
 Les champs à compléter : 
 * Le nom
-* La période
+* L'année
+* Le lieu
+* La lutte
+* La stratégie
 * ...
 
-Lorsqu'une fiche est modifier, ajouter ou supprimer les modifications se font directement dans la base de données et l'utilisateur pourra trouver la fiche dans "Histoire de lutte" ou retrouver la question lier à la fiche dans le quizz.
+La plupart des champs sont obligatoire
+
+Lorsqu'une fiche est modifier, ajouter ou supprimer, les modifications se font directement dans la base de données et l'utilisateur pourra trouver la fiche dans "Histoire de lutte" ou retrouver la question lier à la fiche dans le quizz.
+
+### Critères de réussite
+* Les champs doivent être lier à la base de données
+* La page doit être sécuriser
+* Design simple et validé par l'asbl
+* Les fiches peuvent être modifiable/supprimable/ajoutable/vérifiable sans entrer dans le code
+
+### screens
+
 
