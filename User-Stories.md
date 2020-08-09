@@ -41,7 +41,8 @@ Lorsqu'une fiche est modifier, ajouter ou supprimer, les modifications se font d
 ### Critères de réussite
 * Toutes les désobéissance s'y trouve trié par ordre croissant sur la date
 * L'image est cliquable pour en savoir plus sur le personnage
+* Un pop-up qui reprend toutes les infos de la désobéissance quand on clique sur "en savoir plus"
 * Design simple et validé par l'asbl
-* accessible depuis la navbar
+* La page est accessible depuis la navbar
 
 ### screens
