@@ -4,7 +4,7 @@
 **[R4. Backend](https://github.com/sebfoothock/QuinoaAout/wiki/4.-Backend)**<br>
 **[5. Architecture fonctionnement](https://github.com/sebfoothock/QuinoaAout/wiki/5.-Architecture-fonctionnement)**<br>
 **[6. Diagramme de classe](https://github.com/sebfoothock/QuinoaAout/wiki/6.-Diagramme-de-classe)**<br>
-**[7. Justification BDD](https://github.com/sebfoothock/QuinoaAout/wiki/7.-Justification-BDD)**<br>
+**[R7. Justification BDD](https://github.com/sebfoothock/QuinoaAout/wiki/7.-Justification-BDD)**<br>
 **[R8. Diagramme BDD](https://github.com/sebfoothock/QuinoaAout/wiki/8.-Diagramme-BDD)**<br>
 **[9. Documentation API](https://github.com/sebfoothock/QuinoaAout/wiki/9.-Documentation-API)**<br>
 **[10. Installation](https://github.com/sebfoothock/QuinoaAout/wiki/10.-Installation)**<br>
