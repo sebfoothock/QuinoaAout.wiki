@@ -9,7 +9,7 @@
 **[9. Documentation API](https://github.com/sebfoothock/QuinoaAout/wiki/9.-Documentation-API)**<br>
 **[10. Installation](https://github.com/sebfoothock/QuinoaAout/wiki/10.-Installation)**<br>
 **[11. Liens](https://github.com/sebfoothock/QuinoaAout/wiki/11.-Liens)**<br>
-**[12. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
+**[12. Docs coaching](https://github.com/sebfoothock/QuinoaAout/wiki/12.-Docs-coaching)**<br>
 **[13. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
 **[14. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
 **[15. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
