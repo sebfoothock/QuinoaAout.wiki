@@ -12,8 +12,8 @@
 **[R12. Docs coaching](https://github.com/sebfoothock/QuinoaAout/wiki/12.-Docs-coaching)**<br>
 **[13. Test unitaires](https://github.com/sebfoothock/QuinoaAout/wiki/13.-Test-unitaires)**<br>
 **[14. Analyse sécurité](https://github.com/sebfoothock/QuinoaAout/wiki/14.-Analyse-sécurité)**<br>
-**[15. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
-**[16. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
-**[17. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
-**[18. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
-**[19. Fronted](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Fronted)**<br>
+**[15. Bonus](https://github.com/sebfoothock/QuinoaAout/wiki/15.-bonus)**<br>
+**[16. Références](https://github.com/sebfoothock/QuinoaAout/wiki/16.-Références)**<br>
+**[17. Interactions clients](https://github.com/sebfoothock/QuinoaAout/wiki/17.-Interactions-clients)**<br>
+**[18. Fonctionnement du groupe](https://github.com/sebfoothock/QuinoaAout/wiki/18.-Fonctionnement-du-groupe)**<br>
+**[19. Conclusion personnelle](https://github.com/sebfoothock/QuinoaAout/wiki/19.-Conclusion-personnelle)**<br>
