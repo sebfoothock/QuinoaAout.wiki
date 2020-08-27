@@ -16,4 +16,4 @@
 **[R16. Références](https://github.com/sebfoothock/QuinoaAout/wiki/16.-Références)**<br>
 **[R17. Interactions clients](https://github.com/sebfoothock/QuinoaAout/wiki/17.-Interactions-clients)**<br>
 **[R18. Fonctionnement du groupe](https://github.com/sebfoothock/QuinoaAout/wiki/18.-Fonctionnement-du-groupe)**<br>
-**[19. Conclusion personnelle](https://github.com/sebfoothock/QuinoaAout/wiki/19.-Conclusion-personnelle)**<br>
+**[R19. Conclusion personnelle](https://github.com/sebfoothock/QuinoaAout/wiki/19.-Conclusion-personnelle)**<br>
