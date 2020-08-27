@@ -7,7 +7,7 @@
 **[R7. Justification BDD](https://github.com/sebfoothock/QuinoaAout/wiki/7.-Justification-BDD)**<br>
 **[R8. Diagramme BDD](https://github.com/sebfoothock/QuinoaAout/wiki/8.-Diagramme-BDD)**<br>
 **[9. Documentation API](https://github.com/sebfoothock/QuinoaAout/wiki/9.-Documentation-API)**<br>
-**[10. Installation](https://github.com/sebfoothock/QuinoaAout/wiki/10.-Installation)**<br>
+**[R10. Installation](https://github.com/sebfoothock/QuinoaAout/wiki/10.-Installation)**<br>
 **[11. Liens](https://github.com/sebfoothock/QuinoaAout/wiki/11.-Liens)**<br>
 **[R12. Docs coaching](https://github.com/sebfoothock/QuinoaAout/wiki/12.-Docs-coaching)**<br>
 **[13. Test unitaires](https://github.com/sebfoothock/QuinoaAout/wiki/13.-Test-unitaires)**<br>
