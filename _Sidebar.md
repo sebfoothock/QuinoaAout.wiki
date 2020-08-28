@@ -1,4 +1,4 @@
-**[1. Description du projet](https://github.com/sebfoothock/QuinoaAout/wiki/1.-Description-du-projet)**<br>
+**[R1. Description du projet](https://github.com/sebfoothock/QuinoaAout/wiki/1.-Description-du-projet)**<br>
 **[R2. User Stories](https://github.com/sebfoothock/QuinoaAout/wiki/2.-User-Stories)**<br>
 **[R3. Frontend](https://github.com/sebfoothock/QuinoaAout/wiki/3.-Frontend)**<br>
 **[R4. Backend](https://github.com/sebfoothock/QuinoaAout/wiki/4.-Backend)**<br>
@@ -8,7 +8,7 @@
 **[R8. Diagramme BDD](https://github.com/sebfoothock/QuinoaAout/wiki/8.-Diagramme-BDD)**<br>
 **[R9. Documentation API](https://github.com/sebfoothock/QuinoaAout/wiki/9.-Documentation-API)**<br>
 **[R10. Installation](https://github.com/sebfoothock/QuinoaAout/wiki/10.-Installation)**<br>
-**[11. Liens](https://github.com/sebfoothock/QuinoaAout/wiki/11.-Liens)**<br>
+**[R11. Liens](https://github.com/sebfoothock/QuinoaAout/wiki/11.-Liens)**<br>
 **[R12. Docs coaching](https://github.com/sebfoothock/QuinoaAout/wiki/12.-Docs-coaching)**<br>
 **[R13. Test unitaires](https://github.com/sebfoothock/QuinoaAout/wiki/13.-Test-unitaires)**<br>
 **[R14. Analyse sécurité](https://github.com/sebfoothock/QuinoaAout/wiki/14.-Analyse-sécurité)**<br>
